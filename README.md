@@ -1,2 +1,5 @@
-# Transformer_Architecture
-I will be unrolling the main components of a traditional transformer including encoder, decoder model unwrapping the self attention mechanism, the feed forward network layers, layer normalization, regularization, residual connections using sublayers and the encoder/ decoder layer architectures
+# Transformer from scratch
+
+The parts of a transformer encoder written by hand in PyTorch, to learn how they fit together: layer normalisation, residual connections, the encoder layer and the encoder stack.
+
+Everything is in `encoder.py`. The decoder is not written yet.
